@@ -512,6 +512,7 @@ Other documents/videos that might be of interest to those interested in Learning
 - [Awesome RLHF](https://github.com/opendilab/awesome-RLHF)
 - [Awesome End-to-End Autonomous Driving](https://github.com/opendilab/awesome-end-to-end-autonomous-driving)
 - [Awesome Legged Locomotion Learning](https://github.com/gaiyi7788/awesome-legged-locomotion-learning)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - [Awesome Driving Behavior Prediciton](https://github.com/opendilab/awesome-driving-behavior-prediction)
 - [Reinforcement Learning Resources](https://github.com/datascienceid/reinforcement-learning-resources)
 ### Lectures / Courses
